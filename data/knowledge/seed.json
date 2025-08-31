@@ -1,0 +1,107 @@
+[
+  {
+    "origin": "Ahmedabad",
+    "destination": "Kutch",
+    "routeSummary": "Ahmedabad to Kutch via Bhuj (approx. 400 km, 7–8 hours). Kutch is known for the White Rann desert, Rann Utsav, handicrafts, and wildlife sanctuaries."
+  },
+  {
+    "origin": "Ahmedabad",
+    "destination": "Gir National Park",
+    "routeSummary": "Ahmedabad to Gir (approx. 330 km, 6 hours). Gir is home to the Asiatic lions, leopards, and a variety of birds."
+  },
+  {
+    "origin": "Ahmedabad",
+    "destination": "Somnath",
+    "routeSummary": "Ahmedabad to Somnath (approx. 410 km, 8 hours). Somnath temple is one of the 12 Jyotirlingas on the Arabian Sea coast."
+  },
+  {
+    "origin": "Ahmedabad",
+    "destination": "Dwarka",
+    "routeSummary": "Ahmedabad to Dwarka (approx. 440 km, 8 hours). Dwarka is a sacred city with Dwarkadhish temple and Nageshwar Jyotirlinga."
+  },
+  {
+    "origin": "Ahmedabad",
+    "destination": "Statue of Unity (Kevadia)",
+    "routeSummary": "Ahmedabad to Statue of Unity (approx. 200 km, 4 hours). World’s tallest statue dedicated to Sardar Vallabhbhai Patel."
+  },
+  {
+    "origin": "Ahmedabad",
+    "destination": "Patan",
+    "routeSummary": "Ahmedabad to Patan (approx. 125 km, 2.5 hours). Famous for Rani ki Vav, a UNESCO World Heritage stepwell."
+  },
+  {
+    "origin": "Ahmedabad",
+    "destination": "Modhera",
+    "routeSummary": "Ahmedabad to Modhera (approx. 100 km, 2 hours). Known for the 11th-century Sun Temple with intricate carvings."
+  },
+  {
+    "origin": "Ahmedabad",
+    "destination": "Champaner-Pavagadh",
+    "routeSummary": "Ahmedabad to Champaner-Pavagadh (approx. 150 km, 3.5 hours). UNESCO World Heritage site with forts, mosques, and temples."
+  },
+  {
+    "origin": "Ahmedabad",
+    "destination": "Saputara",
+    "routeSummary": "Ahmedabad to Saputara (approx. 400 km, 7–8 hours). Gujarat’s only hill station, with lake, gardens, and tribal culture."
+  },
+  {
+    "origin": "Ahmedabad",
+    "destination": "Palitana",
+    "routeSummary": "Ahmedabad to Palitana (approx. 215 km, 5 hours). Sacred Jain site with over 800 temples on Shatrunjaya hills."
+  },
+  {
+    "origin": "Ahmedabad",
+    "destination": "Junagadh",
+    "routeSummary": "Ahmedabad to Junagadh (approx. 320 km, 6 hours). Gateway to Girnar hills, Uparkot fort, and Buddhist caves."
+  },
+  {
+    "origin": "Ahmedabad",
+    "destination": "Vadodara",
+    "routeSummary": "Ahmedabad to Vadodara (approx. 110 km, 2 hours). City of palaces, museums, and nearby UNESCO heritage site Champaner."
+  },
+  {
+    "origin": "Ahmedabad",
+    "destination": "Surat",
+    "routeSummary": "Ahmedabad to Surat (approx. 270 km, 5 hours). Surat is a diamond and textile hub with beaches like Dumas and Suvali."
+  },
+  {
+    "origin": "Ahmedabad",
+    "destination": "Diu (via Sasan Gir)",
+    "routeSummary": "Ahmedabad to Diu (approx. 370 km, 7 hours). Coastal town with beaches, Portuguese forts, and churches."
+  },
+  {
+    "origin": "Ahmedabad",
+    "destination": "Bhavnagar",
+    "routeSummary": "Ahmedabad to Bhavnagar (approx. 170 km, 3.5 hours). Gateway to Palitana, Blackbuck National Park (Velavadar)."
+  },
+  {
+    "origin": "Ahmedabad",
+    "destination": "Girnar",
+    "routeSummary": "Ahmedabad to Girnar (approx. 325 km, 6 hours). Ancient pilgrimage with temples and 10,000+ steps climb."
+  },
+  {
+    "origin": "Ahmedabad",
+    "destination": "Mandvi (Kutch)",
+    "routeSummary": "Ahmedabad to Mandvi (approx. 430 km, 8 hours). Coastal town with Mandvi Beach, Vijay Vilas Palace."
+  },
+  {
+    "origin": "Ahmedabad",
+    "destination": "White Rann (Dhordo)",
+    "routeSummary": "Ahmedabad to White Rann (approx. 410 km, 7–8 hours). Famous for salt desert and Rann Utsav festival."
+  },
+  {
+    "origin": "Ahmedabad",
+    "destination": "Zarwani Waterfalls (Shoolpaneshwar Sanctuary)",
+    "routeSummary": "Ahmedabad to Zarwani (approx. 200 km, 4 hours). Scenic waterfalls near Statue of Unity."
+  },
+  {
+    "origin": "Ahmedabad",
+    "destination": "Marine National Park (Jamnagar)",
+    "routeSummary": "Ahmedabad to Jamnagar (approx. 300 km, 6 hours). India’s first marine sanctuary with coral reefs and dolphins."
+  },
+  {
+    "origin": "Ahmedabad",
+    "destination": "Lothal",
+    "routeSummary": "Ahmedabad to Lothal (approx. 80 km, 1.5 hours). Ancient Indus Valley Civilization site with dockyard and museum."
+  }
+]

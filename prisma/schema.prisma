@@ -1,0 +1,73 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Looking for ways to speed up your queries, or scale easily with your serverless or edge functions?
+// Try Prisma Accelerate: https://pris.ly/cli/accelerate-init
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+enum LocationType {
+  COUNTRY
+  STATE
+  CITY
+  DISTRICT
+  PLACE
+  BEACH
+  LANDMARK
+}
+
+model Location {
+  id        Int          @id @default(autoincrement())
+  name      String       @unique
+  type      LocationType
+  latitude  Decimal      @db.Decimal(9, 6)
+  longitude Decimal      @db.Decimal(9, 6)
+  parentId  Int?
+  createdAt DateTime     @default(now())
+  updatedAt DateTime     @updatedAt
+  parent    Location?    @relation("ParentChild", fields: [parentId], references: [id])
+  children  Location[]   @relation("ParentChild")
+
+  places Place[]
+}
+
+model Place {
+  id          Int      @id @default(autoincrement())
+  locationId  Int
+  name        String
+  description String?
+  latitude    Decimal? @db.Decimal(9, 6)
+  longitude   Decimal  @db.Decimal(9, 6)
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  //Relation
+  location Location @relation(fields: [locationId], references: [id], onDelete: Cascade)
+}
+
+model Page {
+  id          Int           @id @default(autoincrement())
+  title       String        @unique
+  url         String        @unique
+  lead        String?
+  lastFetched DateTime      @updatedAt
+  PageSection PageSection[]
+}
+
+model PageSection {
+  id      Int    @id @default(autoincrement())
+  pageId  Int
+  title   String
+  order   Int
+  content Json?
+  page    Page   @relation(fields: [pageId], references: [id], onDelete: Cascade)
+
+  @@unique([pageId, title])
+}
