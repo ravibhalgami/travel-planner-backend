@@ -24,16 +24,17 @@ enum LocationType {
 }
 
 model Location {
-  id        Int          @id @default(autoincrement())
-  name      String       @unique
-  type      LocationType
-  latitude  Decimal      @db.Decimal(9, 6)
-  longitude Decimal      @db.Decimal(9, 6)
-  parentId  Int?
-  createdAt DateTime     @default(now())
-  updatedAt DateTime     @updatedAt
-  parent    Location?    @relation("ParentChild", fields: [parentId], references: [id])
-  children  Location[]   @relation("ParentChild")
+  id          Int                                   @id @default(autoincrement())
+  name        String                                @unique
+  type        LocationType
+  latitude    Decimal?                              @db.Decimal(9, 6)
+  longitude   Decimal?                              @db.Decimal(9, 6)
+  parentId    Int?
+  coordinates Unsupported("geometry(Point, 4326)")?
+  createdAt   DateTime                              @default(now())
+  updatedAt   DateTime                              @updatedAt
+  parent      Location?                             @relation("ParentChild", fields: [parentId], references: [id])
+  children    Location[]                            @relation("ParentChild")
 
   places Place[]
 }
